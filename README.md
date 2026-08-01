@@ -1,5 +1,8 @@
 # PostFind — Telegram Search API
-![PostFind Logo](https://raw.githubusercontent.com/AlexVoidITO/post-find/master/public/post_find.png)
+
+<img src="https://raw.githubusercontent.com/AlexVoidITO/post-find/master/public/post_find.png" alt="PostFind Logo" width="200" />
+
+**PostFind** — REST API для поиска постов в публичных Telegram-каналах на основе парсинга `https://t.me/s/` без использования официального Telegram API.
 
 # API Documentation
 
