@@ -1,3 +1,6 @@
+# PostFind — Telegram Search API
+![PostFind Logo](https://raw.githubusercontent.com/AlexVoidITO/post-find/master/public/post_find.png)
+
 # API Documentation
 
 **Base URL:** `http://localhost:3000`
