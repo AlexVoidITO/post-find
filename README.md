@@ -16,7 +16,7 @@
 # Быстрый старт
 
 ```bash
-git clone https://github.com/your-username/postfind.git
+git clone https://github.com/AlexVoidITO/postfind.git
 cd postfind
 
 #  Cоздайте .env :
